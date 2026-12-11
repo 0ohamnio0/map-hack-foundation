@@ -2,10 +2,7 @@
 
 ![Map Hack — CH.3](docs/readme/ch3-mart.png)
 
-*A self-critique of \<map hack\> — Song Haemin*
-
-- **Play**: https://map-hack-foundation.vercel.app (desktop only, WebGL required)
-- **Development notes** (Korean): [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)
+- **Play**: [maphack.world](https://maphack.world) (desktop only, WebGL required)
 - **License**: [CC BY-SA 4.0](LICENSE) — see [License](#license) below
 - **한국어**: [README.ko.md](README.ko.md)
 

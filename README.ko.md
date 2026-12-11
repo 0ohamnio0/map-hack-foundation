@@ -4,8 +4,7 @@
 
 *송해민*
 
-- **플레이**: https://map-hack-foundation.vercel.app (데스크톱 전용, WebGL 필요)
-- **개발 노트**: [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)
+- **플레이**: [maphack.world](https://maphack.world) (데스크톱 전용, WebGL 필요)
 - **라이선스**: [CC BY-SA 4.0](LICENSE) — 아래 [라이선스](#라이선스) 참고
 - **English**: [README.md](README.md)
 
