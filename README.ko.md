@@ -1,8 +1,8 @@
 # 수용소로서의 미술관
 
-![Map Hack — CH.3](docs/readme/ch3-mart.png)
-
 *송해민*
+
+![Map Hack — CH.3](docs/readme/ch3-mart.png)
 
 - **플레이**: [maphack.world](https://maphack.world) (데스크톱 전용, WebGL 필요)
 - **라이선스**: [CC BY-SA 4.0](LICENSE) — 아래 [라이선스](#라이선스) 참고
