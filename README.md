@@ -1,5 +1,7 @@
 # The Museum as Asylum
 
+*[Song Haemin](https://songhaemin.net/)*
+
 ![Map Hack — CH.3](docs/readme/ch3-mart.png)
 
 - **Play**: [maphack.world](https://maphack.world) (desktop only, WebGL required)

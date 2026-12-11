@@ -1,6 +1,6 @@
 # 수용소로서의 미술관
 
-*송해민*
+*[송해민](https://songhaemin.net/)*
 
 ![Map Hack — CH.3](docs/readme/ch3-mart.png)
 
